@@ -1,4 +1,5 @@
-# Zoho CRM Integration
+# Zoho CRM Integration  
+Submitted by : Ashmit Tiwari
 
 This project implements a Zoho CRM integration using the Zoho CRM V8 REST API and OAuth 2.0.
 
@@ -106,10 +107,3 @@ Dependencies:
 - python-dotenv
 - Zoho CRM REST API V8
 - OAuth 2.0
-
----
-
-# Author
-
-Ashmit Tiwari
-AI Engineer Intern [CATI AI]
